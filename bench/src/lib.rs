@@ -34,6 +34,7 @@ pub use sliding_min::*;
 pub use split::*;
 
 use packed_seq::{PackedSeqVec, SeqVec};
+use seq_hash::packed_seq;
 
 pub(crate) const MAXIMUM_K_SIZE: usize = u32::max_value() as usize;
 

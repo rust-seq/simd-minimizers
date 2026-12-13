@@ -1,8 +1,9 @@
 use itertools::Itertools;
+use packed_seq::wide;
 use packed_seq::{AsciiSeq, AsciiSeqVec, Delay, PackedSeqVec, Seq, SeqVec, unpack_base};
 use rand::{Rng, random_range};
 use rayon::iter::{IntoParallelRefIterator, ParallelIterator};
-use seq_hash::{KmerHasher, MulHasher, NtHasher};
+use seq_hash::{KmerHasher, MulHasher, NtHasher, packed_seq};
 use simd_minimizers::{
     Cache, canonical_minimizers, collect::CollectAndDedup, minimizers, private::*,
 };
